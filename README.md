@@ -8,4 +8,5 @@
 4. 'npm run dev' to start the Vite server
 5. Click on the the link provided in the terminal
 6. Find the Webpage containing homework submissions, including the midterm and the final projects!
-7. Enjoy :)
+7. finished homework code (my contributions) lives inside of '/dynamic_web/an3707_homework/src/classCode/Dynamic_Web_Fall26/Week0[x]/end_of_class_code'
+8. Enjoy :)
